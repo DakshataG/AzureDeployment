@@ -1,0 +1,8 @@
+README.md
+setup.py
+firstmlproject.egg-info/PKG-INFO
+firstmlproject.egg-info/SOURCES.txt
+firstmlproject.egg-info/dependency_links.txt
+firstmlproject.egg-info/requires.txt
+firstmlproject.egg-info/top_level.txt
+src/__init__.py
